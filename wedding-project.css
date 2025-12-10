@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    min-height: 4200px;
+    font-family: "Raleway",sans-serif;
+}
+header{
+    width: 100%;
+    height: 667px;
+    background-image: url(date.jpg);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    line-height: 2;
+    letter-spacing: 4px;
+}
+.head-contents{
+    color: white;
+    font-size: 20px;
+}
+#names{
+    font-size: 64px;
+    font-weight: 400;
+    margin: 10 0;
+}
+nav{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: white;
+    height: 60px;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    margin: 0;
+    text-align: center;
+    justify-content: center;
+    padding: 5px;
+    
+}
+ul li a{
+    padding: 20px  120px;
+    display: inline-block;
+}
+.nav-items, .nav-rest{
+    text-decoration: none;
+    color: black;
+}
+.nav-items:hover{
+    background-color: gray;
+
+}
+.nav-rest:hover{
+    background-color: black;
+    color: white;
+}
+#names{
+    text-align: center;
+    margin: 10px 0;
+}
+#kiss{
+    width: 980px;
+    height: 551px;
+    margin: 0px auto;
+}
+#kiss img{
+    width: 100%;
+    height: 100vh;
+}
+
+div #names {
+    font-size: 40px;
+}
+#names-container{
+    margin: 100px 0px;
+}
+#kiss p{
+    margin-top: 50px;
+    text-align: justify;
+}
+.button{
+    background-color: black;
+    color: white;
+    font-size: 24px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 50px;
+    margin-left: 40%;
+}
+.button:hover{
+    color: black;
+    background-color: gray;
+    cursor: pointer;
+}
+#flowers{
+    width: 100%;
+    height: 668px;
+    margin-top: 400px;
+    background-image: url(flowers.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    line-height: 100px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#flowers h1{
+    font-size: 70px;
+}
+#flowers p{
+    font-size: 35px;
+}
+#wtext{
+   display: flex;
+   flex-direction: column; 
+   font-size: 20px;
+   font-family: "Raleway",sans-serif;
+   text-align: center;
+   justify-content: center;
+}
+#wtext h1{
+    margin-top: 100px;
+    margin-bottom: 100px;
+    color: rgba(0, 0, 0, 0.329);
+}
+#wlocation{
+width: 980px;
+height: 653px;
+margin: 0px auto;
+}
+#wlocation img{
+    width: 100%;
+}
+.when-where{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: space-evenly;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.when-where #when{
+    line-height: 40px;
+}
+.when-where #when h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+
+}
+.when-where #where{
+    line-height: 40px;
+}
+.when-where #where h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+
+}
+footer{
+    width: 100%;
+    background-color: pink;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    line-height: 80px;
+    align-items: center;
+}
+footer h1{
+    font-size: 50px;
+}
+footer h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+footer button{
+    display: inline-block;
+    width: 180px;
+    height: 70px;
+    color: white;
+    background-color: tomato;
+    border: none;
+    border-radius: 5px;
+    font-size: 25px;
+}
+footer button:hover{
+     display: inline-block;
+    width: 180px;
+    height: 70px;
+    background-color:lightgray;
+    color: black;
+    cursor: pointer;
+}
